@@ -2,6 +2,53 @@
 
 One short line per change. Newest first. From 0.9.21, each version lists changes from user feedback, fixes from error reports, and other changes.
 
+## 0.9.22 (2026-12-14)
+
+### From user feedback
+
+- Signing in the old way now moves you to the secure sign-in by itself; you don't sign in again.
+- New Projects ▸ Project Manager… opens, renames, moves and archives projects.
+- Renaming a project also renames its folder.
+- Archive packs a project into one compressed file; Unarchive brings it back.
+- Each project can have its own model settings.
+- Project Manager ▸ Settings… changes a closed project's session settings.
+- New Sessions ▸ Transcripts… lists saved transcripts with a five-word summary.
+- A project keeps its own transcripts, and they move with it when a session becomes a project.
+- Compress… shortens a project's context to 16K, 32K, 64K or 128K tokens.
+- Every Context window has a Compress… button.
+- Claude Code and Codex on this computer can be the summarizer.
+- The model can suggest a change to the Rehydrate, End session or system prompt document; you review it side by side.
+- A suggested change can apply to this project only or everywhere.
+- A project can add to those documents with a *.additions.md file.
+- The UI menu is now called Settings.
+- Log transcripts locally is now in the Sessions menu.
+- The Server menu lists your signed-in servers for a quick switch.
+- Default settings moved to the Sessions menu.
+- Every tab has Session Overrides.
+- Mode is now under Send.
+- Clear also empties the Reasoning panel.
+- The global system prompt is kept next to the program with the other documents.
+- Finish Check is now called the Classifier.
+- Starter roles are now Code writer, Code editor, Reviewer, Planner, Rewriter, Summarizer and Extractor.
+- New Account ▸ Remote control… lets your phone drive this app, with each action approved as you set.
+- New look: graphite and indigo.
+
+### Fixes from error reports
+
+- A lost answer to a device certificate request no longer leaves the device without one.
+- A build missing its built-in certificate now says so.
+- A locked phone start no longer reports a critical error.
+
+### Other changes
+
+- Online Setup and the Lite downloader use the secure sign-in.
+- The keep-alive channel runs inside the secure sign-in.
+- When the server can check commands, it checks every command that isn't a plain read.
+- Warnings before a command read the same whichever check raised them.
+- The command check catches more ways of writing commands that change files outside the working folder.
+- Shell commands no longer read from the app's input.
+- Splitters are easier to grab.
+
 ## 0.9.21 (2026-12-07)
 
 ### From user feedback
